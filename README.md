@@ -56,6 +56,8 @@ I'm a passionate **Information Science and Engineering student** at **Bangalore 
 </tr>
 </table>
 
+---
+
 
 **My Philosophy:**  
 "Consistency, curiosity and continuous learning are the keys to success."
