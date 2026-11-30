@@ -60,25 +60,42 @@ I'm a passionate **Information Science and Engineering student** at **Bangalore 
 
 ---
 
-## 💻 Tech Stack & Tools
+
+## 💻 My Knowledge & Tech Stack
 
 <div align="center">
 
-### Programming Languages
+### 👨‍💻 Programming Languages
+<img src="https://skillicons.dev/icons?i=c,python,java,mysql&theme=light" />
 
-<img src="https://skillicons.dev/icons?i=c,java,python,sql&theme=light" />
-
-### Web & Backend Development
-
+### 🌐 Web & Backend Development
 <img src="https://skillicons.dev/icons?i=html,css,js,java,spring,mysql&theme=light" />
 
-### Cloud & DevOps
+### ☁️ Cloud Computing & DevOps
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=light" />
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux&theme=light" />
+### 🛠️ Development Tools & Platforms
+<img src="https://skillicons.dev/icons?i=vscode,git,github,idea,postgres,mysql&theme=light" />
 
-### Development Tools
+### 📚 Currently Learning
+<img src="https://img.shields.io/badge/Java_Backend-Learning-EF93C4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AWS_Cloud-Learning-F8BBD0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DevOps-Learning-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DSA-Learning-EF93C4?style=for-the-badge"/>
 
-<img src="https://skillicons.dev/icons?i=vscode,idea,postman,postgres&theme=light" />
+</div>
+
+
+---
+
+### 🎨 AI & Creative Tools
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
+<img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
 
 </div>
 
@@ -119,62 +136,6 @@ I'm a passionate **Information Science and Engineering student** at **Bangalore 
 <br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=ManojHK27&theme=rose-pine&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ManojHK27&bg_color=1a1b27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&radius=12"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<!-- GitHub Action: Generate contribution snake animation -->
-
-<!--
-Create .github/workflows/snake.yml
-
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ManojHK27
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManojHK27/ManojHK27/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManojHK27/ManojHK27/output/github-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ManojHK27/ManojHK27/output/github-snake.svg" width="100%"/>
-</picture>
 
 </div>
 
