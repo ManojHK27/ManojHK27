@@ -45,8 +45,6 @@ I'm a passionate **Information Science and Engineering student** at **Bangalore 
 - 🎯 Career Goal: Become a successful Software Engineer
 - 📚 Always learning, building and growing!
 
-**My Philosophy:**  
-"Consistency, curiosity and continuous learning are the keys to success."
 
 </td>
 
@@ -57,6 +55,10 @@ I'm a passionate **Information Science and Engineering student** at **Bangalore 
 </td>
 </tr>
 </table>
+
+
+**My Philosophy:**  
+"Consistency, curiosity and continuous learning are the keys to success."
 
 ---
 
