@@ -69,7 +69,7 @@ I'm a passionate **Information Science and Engineering student** at **Bangalore 
 <img src="https://skillicons.dev/icons?i=c,python,java,mysql&theme=light" />
 
 ### 🌐 Web & Backend Development
-<img src="https://skillicons.dev/icons?i=html,css,js,java,spring,mysql&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,java,spring,mysql&theme=light" />
 
 ### ☁️ Cloud Computing & DevOps
 <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=light" />
@@ -101,17 +101,8 @@ I'm a passionate **Information Science and Engineering student** at **Bangalore 
 
 ---
 
-## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/ManojHK27">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ManojHK27&repo=OnlineMCQExam&theme=rose_pine&hide_border=true" />
-</a>
-
-</div>
-
-### Other Projects
+### Projects
 
 | Project | Description | Technologies |
 |---|---|---|
